@@ -2,6 +2,13 @@
 
 Protótipo do trabalho de conclusão de curso (Projeto Final de Curso 1, graduação) sobre comboios de veículos terrestres (*platooning*) em rodovias, construído sobre o simulador [CARLA](https://carla.org/).
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/images/convoy-dark.svg">
+  <img src="docs/images/convoy-light.svg" width="560" alt="Três trajetórias paralelas de veículos ao longo do tempo">
+</picture>
+
+O desenho ilustra a ideia do comboio, em que cada veículo repete o movimento do anterior. O protótipo ainda não faz esse controle.
+
 **Status:** projeto acadêmico, mantido como arquivo. É um protótipo inicial: `client.py`, `route.py` e `server.py` estão vazios.
 
 ## Conteúdo
